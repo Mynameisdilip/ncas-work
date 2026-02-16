@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+
+langchain==0.1.16
+langchain-community==0.0.36
+langchain-text-splitters==0.0.1
+langchain-huggingface
+langchain-groq
+
+sentence-transformers
+faiss-cpu
+chardet
+requests
